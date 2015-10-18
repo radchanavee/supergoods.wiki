@@ -20,4 +20,4 @@ Persona:นักเรียนมาจากต่างจังหวัด
 
 Persona:นักท่องเที่ยวชาวจีน
 
-![](http://www.mx7.com/view2/yFBr5peDajlHKDoO)
+![](https://scontent-kul1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1959312_10203193799286136_5758745668279346729_n.jpg?oh=035fe88744a9a2167ea6df8267a42c23&oe=56D22525)

@@ -21,3 +21,5 @@ Persona:นักเรียนมาจากต่างจังหวัด
 Persona:นักท่องเที่ยวชาวจีน
 
 ![](https://scontent-kul1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1959312_10203193799286136_5758745668279346729_n.jpg?oh=035fe88744a9a2167ea6df8267a42c23&oe=56D22525)
+
+StoryBoard:ภาพไม่ชัดโหลดนี่เลยครับ https://www.dropbox.com/s/bgjoly0g2frun8b/HCI.zip?dl=0

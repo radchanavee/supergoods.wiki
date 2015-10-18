@@ -11,3 +11,13 @@ Task : ไม่ทราบว่าต้องลงสถานีใด
 ![](https://scontent.fbkk2-1.fna.fbcdn.net/hphotos-xfa1/v/t1.0-9/1610824_10203190908413866_5708960173809048700_n.jpg?oh=e3940b934b54d21a8019fb03a2438983&oe=56D1956B)
 
 ![](https://fbcdn-photos-e-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-0/s526x395/12096153_10203190887013331_4142949147595436373_n.jpg?oh=68139bd7d93cb2f87deeeed6ca3097e9&oe=56972EDF&__gda__=1452561696_63e12ab8c9fad3c6ccdf4f4bae7257f2)
+
+Story board
+
+Persona:นักเรียนมาจากต่างจังหวัด
+
+![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xat1/v/t1.0-9/12143076_10203193800406164_4060987689607487053_n.jpg?oh=5c023943a4bc7f4be711b31502e2fc4c&oe=56931E62&__gda__=1451821728_8c2a3d0d76855eec1f3e057763fa8ee7)
+
+Persona:นักท่องเที่ยวชาวจีน
+
+![](https://scontent-kul1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1959312_10203193799286136_5758745668279346729_n.jpg?oh=035fe88744a9a2167ea6df8267a42c23&oe=56D22525)

@@ -16,4 +16,4 @@ Welcome to the supergoods wiki!
 
 3) ผลลัพธ์ที่ได้ในการเก็บข้อมูลผู้ใช้งานและความต้องการของผู้ใช้อย่างชัดเจน - 
 
-![](https://scontent.fbkk1-1.fna.fbcdn.net/hphotos-xpa1/v/t34.0-12/12016617_10203062209236467_1619188866_n.jpg?oh=3159bd6b52c305c33ce2dd67d6ebcbf3&oe=55F692DF)
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/12016617_10203062209236467_1619188866_n.jpg?oh=a19ae79acd12d12a8e494a3809206193&oe=56275A5F&__gda__=1445414578_840072528930674cadcca5510d8a12c0)
